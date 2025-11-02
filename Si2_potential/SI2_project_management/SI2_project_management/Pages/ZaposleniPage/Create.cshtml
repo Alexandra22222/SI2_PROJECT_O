@@ -1,0 +1,38 @@
+﻿@page
+@model SI2_project_management.Pages.ZaposleniPage.CreateModel
+
+@{
+    ViewData["Title"] = "Dodaj zaposlenog";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Dodaj zaposlenog</h2>
+
+<form method="post" class="mt-3">
+    @Html.AntiForgeryToken()
+
+    <div class="form-group mb-3">
+        <label asp-for="Zaposleni.Ime"></label>
+        <input asp-for="Zaposleni.Ime" class="form-control" />
+        <span asp-validation-for="Zaposleni.Ime" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="Zaposleni.Prezime"></label>
+        <input asp-for="Zaposleni.Prezime" class="form-control" />
+        <span asp-validation-for="Zaposleni.Prezime" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="Zaposleni.RadniSati"></label>
+        <input asp-for="Zaposleni.RadniSati" type="number" class="form-control" min="0" step="1" />
+        <span asp-validation-for="Zaposleni.RadniSati" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">💾 Sačuvaj</button>
+    <a asp-page="./ZaposleniPage" class="btn btn-secondary">⬅ Nazad</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

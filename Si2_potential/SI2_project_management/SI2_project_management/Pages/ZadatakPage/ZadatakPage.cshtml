@@ -1,0 +1,51 @@
+﻿@page "{radniPaketId:int}"
+@model SI2_project_management.Pages.ZadatakPage.ZadatakPageModel
+
+@{
+    ViewData["Title"] = "Zadaci";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Zadaci za radni paket: @Model.RadniPaketIme</h2>
+
+
+<p>
+    <a asp-page="./Create" asp-route-radniPaketId="@Model.RadniPaketId" class="btn btn-primary">➕ Kreiraj novi zadatak</a>
+</p>
+
+@if (Model.Zadaci == null || !Model.Zadaci.Any())
+{
+    <p class="text-muted">Nema zadataka za ovaj radni paket.</p>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Naziv</th>
+                <th>Datum kreiranja</th>
+                <th>Planirani završetak</th>
+                <th>Status</th>
+                <th>Akcije</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Zadaci)
+            {
+                <tr>
+                    <td>@item.Ime</td>
+                    <td>@item.DatumPravljenja.ToString("dd.MM.yyyy")</td>
+                    <td>@item.DatumPravljenja.AddDays((double)item.VremeZaRad).ToString("dd.MM.yyyy")</td>
+                    <td>@(item.StatusZavrsetka ? "Završen" : "U toku")</td>
+                    <td>
+                        <a asp-page="./Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">✏️ Izmeni</a>
+                        <a asp-page="./Dodeli" asp-route-zadatakId="@item.Id" class="btn btn-sm btn-outline-success">👤 Dodeli</a>
+                        <a asp-page="../AktivnostPage/AktivnostPage" asp-route-zadatakId="@item.Id" class="btn btn-sm btn-outline-info">🔍 Aktivnosti</a>
+                        <a asp-page="./Delete" asp-route-id="@item.Id" asp-route-radniPaketId="@Model.RadniPaketId" class="btn btn-sm btn-outline-danger">🗑 Obriši</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a asp-page="../RadniPaketPage/Details" asp-route-id="@Model.RadniPaketId" class="btn btn-secondary mt-3">⬅ Nazad</a>

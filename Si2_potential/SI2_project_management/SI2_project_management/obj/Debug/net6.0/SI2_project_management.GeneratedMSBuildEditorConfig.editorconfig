@@ -1,0 +1,173 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = SI2_project_management
+build_property.RootNamespace = SI2_project_management
+build_property.ProjectDir = C:\Users\user\Desktop\Si2_potential\SI2_project_management\SI2_project_management\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\user\Desktop\Si2_potential\SI2_project_management\SI2_project_management
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 6.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/AktivnostPage/AktivnostPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWt0aXZub3N0UGFnZVxBa3Rpdm5vc3RQYWdlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/AktivnostPage/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWt0aXZub3N0UGFnZVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/AktivnostPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWt0aXZub3N0UGFnZVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/AktivnostPage/Dodeli.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWt0aXZub3N0UGFnZVxEb2RlbGkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/AktivnostPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWt0aXZub3N0UGFnZVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ProjekatPage/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVrYXRQYWdlXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ProjekatPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVrYXRQYWdlXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ProjekatPage/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVrYXRQYWdlXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ProjekatPage/Dodeli.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVrYXRQYWdlXERvZGVsaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ProjekatPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVrYXRQYWdlXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ProjekatPage/ProjekatPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVrYXRQYWdlXFByb2pla2F0UGFnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/RadniPaketPage/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmFkbmlQYWtldFBhZ2VcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/RadniPaketPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmFkbmlQYWtldFBhZ2VcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/RadniPaketPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmFkbmlQYWtldFBhZ2VcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/RadniPaketPage/RadniPaketPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmFkbmlQYWtldFBhZ2VcUmFkbmlQYWtldFBhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/TimPage/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGltUGFnZVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/TimPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGltUGFnZVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/TimPage/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGltUGFnZVxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/TimPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGltUGFnZVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/TimPage/TimPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGltUGFnZVxUaW1QYWdlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZadatakPage/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFkYXRha1BhZ2VcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZadatakPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFkYXRha1BhZ2VcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZadatakPage/Dodeli.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFkYXRha1BhZ2VcRG9kZWxpLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZadatakPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFkYXRha1BhZ2VcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZadatakPage/ZadatakPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFkYXRha1BhZ2VcWmFkYXRha1BhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZaposleniPage/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFwb3NsZW5pUGFnZVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZaposleniPage/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFwb3NsZW5pUGFnZVxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZaposleniPage/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFwb3NsZW5pUGFnZVxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZaposleniPage/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFwb3NsZW5pUGFnZVxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZaposleniPage/ZaposleniMesecno.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFwb3NsZW5pUGFnZVxaYXBvc2xlbmlNZXNlY25vLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/ZaposleniPage/ZaposleniPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcWmFwb3NsZW5pUGFnZVxaYXBvc2xlbmlQYWdlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/user/Desktop/Si2_potential/SI2_project_management/SI2_project_management/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-8d8yxerjkz

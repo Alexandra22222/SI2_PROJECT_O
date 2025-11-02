@@ -1,0 +1,27 @@
+﻿@page "{id:int}"
+@model SI2_project_management.Pages.TimPage.DetailsModel
+
+@{
+    ViewData["Title"] = "Detalji tima";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Detalji tima: <strong>@Model.Tim.Ime</strong></h2>
+
+<h4>Članovi tima:</h4>
+
+@if (Model.Clanovi == null || !Model.Clanovi.Any())
+{
+    <p class="text-muted">Trenutno nema zaposlenih u ovom timu.</p>
+}
+else
+{
+    <ul>
+        @foreach (var clan in Model.Clanovi)
+        {
+            <li>@clan.Zaposleni.Ime @clan.Zaposleni.Prezime</li>
+        }
+    </ul>
+}
+
+<a asp-page="./TimPage" class="btn btn-secondary">⬅ Nazad</a>

@@ -1,0 +1,37 @@
+﻿@page "{id:int}"
+@model SI2_project_management.Pages.AktivnostPage.DodeliModel
+
+@{
+    ViewData["Title"] = "Dodeli aktivnost";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Dodeli aktivnost zaposlenom</h2>
+
+@if (Model.Aktivnost != null)
+{
+    <div class="mb-3">
+        <h5>Aktivnost: <strong>@Model.Aktivnost.Ime</strong></h5>
+        <p><strong>Zadatak ID:</strong> @Model.Aktivnost.ZadatakId</p>
+    </div>
+}
+
+<form method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Aktivnost.Id" />
+
+    <div class="form-group mb-3">
+        <label for="ZaposleniId" class="form-label">Izaberite zaposlenog (ID - ime i prezime):</label>
+        <select asp-for="ZaposleniId" class="form-select" asp-items="Model.ZaposleniSelectList">
+            <option value="">-- Odaberite zaposlenog --</option>
+        </select>
+        <span asp-validation-for="ZaposleniId" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">💾 Dodeli</button>
+    <a asp-page="./AktivnostPage" asp-route-zadatakId="@Model.Aktivnost.ZadatakId" class="btn btn-secondary">⬅ Nazad</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

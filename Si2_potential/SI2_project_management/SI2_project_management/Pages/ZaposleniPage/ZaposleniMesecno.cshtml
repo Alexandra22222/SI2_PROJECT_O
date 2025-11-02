@@ -1,0 +1,52 @@
+﻿@page "{id:int}"
+@model SI2_project_management.Pages.ZaposleniPage.ZaposleniMesecnoModel
+
+@{
+    ViewData["Title"] = "Zaposleni (narednih 30 dana)";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Mesecni izvestaj</h2>
+
+<div>
+    <p><strong>Ime:</strong> @Model.Zaposleni.Ime</p>
+    <p><strong>Prezime:</strong> @Model.Zaposleni.Prezime</p>
+</div>
+
+<hr />
+
+<h3>Zadaci u ovom mesecu</h3>
+@if (Model.ZadaciZaZaposlenog.Any())
+{
+    <ul>
+        @foreach (var zz in Model.ZadaciZaZaposlenog)
+        {
+            <li>
+                <strong>@zz.Zadatak.Ime</strong> - završetak:
+                @zz.Zadatak.DatumPravljenja.AddDays((double)zz.Zadatak.VremeZaRad).ToString("dd.MM.yyyy")
+            </li>
+        }
+    </ul>
+}
+else
+{
+    <p>Zaposleni nema dodeljenih zadataka u ovom mesecu.</p>
+}
+
+<h3>Aktivnosti u narednih 30 dana</h3>
+@if (Model.AktivnostiZaZaposlenog.Any())
+{
+    <ul>
+        @foreach (var az in Model.AktivnostiZaZaposlenog)
+        {
+            <li>
+                <strong>@az.Aktivnost.Ime</strong> - završetak:
+                @az.Aktivnost.DatumPravljenja.AddDays((double)az.Aktivnost.VremeZaRad).ToString("dd.MM.yyyy")
+            </li>
+        }
+    </ul>
+}
+else
+{
+    <p>Zaposleni nema dodeljenih aktivnosti u ovom mesecu.</p>
+}

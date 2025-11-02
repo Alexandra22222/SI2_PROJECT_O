@@ -1,0 +1,18 @@
+﻿@page
+@model SI2_project_management.Pages.TimPage.CreateModel
+
+@{
+    ViewData["Title"] = "Dodaj tim";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Dodaj novi tim</h1>
+
+<form method="post">
+    <div class="form-group">
+        <label>Ime tima</label>
+        <input asp-for="Tim.Ime" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary mt-3">Sačuvaj</button>
+    <a asp-page="./TimPage" class="btn btn-secondary mt-3">Nazad</a>
+</form>

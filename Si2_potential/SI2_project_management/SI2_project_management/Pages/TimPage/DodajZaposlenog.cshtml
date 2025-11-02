@@ -1,0 +1,29 @@
+﻿@page "{timId:int}"
+@model SI2_project_management.Pages.TimPage.DodajZaposlenogPageModel
+
+@{
+    ViewData["Title"] = "Dodaj zaposlenog u tim";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Dodaj zaposlenog u tim: <strong>@Model.Tim.Ime</strong></h2>
+
+<form method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Tim.Id" />
+
+    <div class="form-group mb-3">
+        <label for="ZaposleniId" class="form-label">Izaberite zaposlenog:</label>
+        <select asp-for="ZaposleniId" class="form-select" asp-items="Model.ZaposleniSelectList">
+            <option value="">-- Odaberite zaposlenog --</option>
+        </select>
+        <span asp-validation-for="ZaposleniId" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">💾 Dodaj u tim</button>
+    <a asp-page="./TimPage" class="btn btn-secondary">⬅ Nazad</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

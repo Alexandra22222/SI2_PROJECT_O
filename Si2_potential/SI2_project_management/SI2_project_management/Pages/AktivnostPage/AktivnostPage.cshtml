@@ -1,0 +1,50 @@
+﻿@page "{zadatakId:int}"
+@model SI2_project_management.Pages.AktivnostPage.AktivnostPageModel
+
+@{
+    ViewData["Title"] = "Aktivnosti";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Aktivnosti za zadatak: @Model.ZadatakIme</h2>
+
+<p>
+    <a asp-page="./Create" asp-route-zadatakId="@Model.ZadatakId" class="btn btn-primary">➕ Dodaj novu aktivnost</a>
+</p>
+
+@if (Model.Aktivnosti == null || !Model.Aktivnosti.Any())
+{
+    <p class="text-muted">Nema aktivnosti za ovaj zadatak.</p>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Naziv</th>
+                <th>Datum kreiranja</th>
+                <th>Planirani završetak</th>
+                <th>Status</th>
+                <th>Akcije</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Aktivnosti)
+            {
+                <tr>
+                    <td>@item.Ime</td>
+                    <td>@item.DatumPravljenja.ToString("dd.MM.yyyy")</td>
+                    <td>@item.DatumPravljenja.AddDays((double)item.VremeZaRad).ToString("dd.MM.yyyy")</td>
+                    <td>@(item.StatusZavrsetka ? "✅ Završen" : "🕓 U toku")</td>
+                    <td>
+                        <a asp-page="./Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">✏️ Izmeni</a>
+                        <a asp-page="./Dodeli" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">✏️ Dodeli</a>
+                        <a asp-page="./Delete" asp-route-id="@item.Id" asp-route-zadatakId="@Model.ZadatakId" class="btn btn-sm btn-outline-danger">🗑 Obriši</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a asp-page="../ZadatakPage/ZadatakPage" asp-route-radniPaketId="@Model.RadniPaketId" class="btn btn-secondary mt-3">⬅ Nazad</a>
+

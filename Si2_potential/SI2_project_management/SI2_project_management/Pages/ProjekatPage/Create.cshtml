@@ -1,0 +1,41 @@
+﻿@page
+@model SI2_project_management.Pages.ProjekatPage.CreateModel
+
+
+@{
+    ViewData["Title"] = "Kreiraj projekat";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Kreiraj novi projekat</h1>
+
+<form method="post">
+    <div class="form-group">
+        <label asp-for="Projekat.Ime" class="control-label"></label>
+        <input asp-for="Projekat.Ime" class="form-control" />
+        <span asp-validation-for="Projekat.Ime" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Projekat.VremeZaRad" class="control-label">Trajanje (u danima)</label>
+        <input asp-for="Projekat.VremeZaRad" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Projekat.StatusZavrsetka" class="control-label">Status završetka</label>
+        <select asp-for="Projekat.StatusZavrsetka" class="form-control">
+            <option value="true">Da</option>
+            <option value="false">Ne</option>
+        </select>
+    </div>
+
+    <input type="hidden" asp-for="Projekat.DatumPravljenja" />
+
+    <br />
+    <button type="submit" class="btn btn-primary">Sačuvaj</button>
+    <a asp-page="./ProjekatPage" class="btn btn-secondary">Nazad</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

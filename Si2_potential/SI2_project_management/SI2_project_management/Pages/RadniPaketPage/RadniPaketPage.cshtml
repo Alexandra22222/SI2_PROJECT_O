@@ -1,0 +1,50 @@
+﻿@page "{projekatId:int}"
+@model SI2_project_management.Pages.RadniPaketPage.RadniPaketPageModel
+
+@{
+    ViewData["Title"] = "Radni paketi";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Radni paketi za projekat: @Model.Projekat?.Ime</h1>
+
+<p>
+    <a asp-page="Create" asp-route-projekatId="@Model.Projekat?.Id" class="btn btn-primary">
+        Kreiraj novi radni paket
+    </a>
+</p>
+
+@if (Model.RadniPaketi.Any())
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Naziv</th>
+                <th>Datum kreiranja</th>
+                <th>Planirani završetak</th>
+                <th>Status</th>
+                <th>Akcije</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.RadniPaketi)
+            {
+                <tr>
+                    <td>@item.Ime</td>
+                    <td>@item.DatumPravljenja.ToString("dd.MM.yyyy")</td>
+                    <td>@item.DatumPravljenja.AddDays((double)item.VremeZaRad).ToString("dd.MM.yyyy")</td>
+                    <td>@(item.StatusZavrsetka ? "Završen" : "U toku")</td>
+                    <td>
+                        <a asp-page="/RadniPaketPage/Edit" asp-route-id="@item.Id">Uredi</a>|
+                        <a asp-page="../ZadatakPage/ZadatakPage" asp-route-radniPaketId="@item.Id">Zadaci</a> |
+                        <a asp-page="./Delete" asp-route-id="@item.Id">Obriši</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>Nema radnih paketa za ovaj projekat.</p>
+}

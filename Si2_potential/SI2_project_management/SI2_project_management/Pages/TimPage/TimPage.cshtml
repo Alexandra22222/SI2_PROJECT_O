@@ -1,0 +1,44 @@
+﻿@page
+@model SI2_project_management.Pages.TimPage.TimModel
+
+@{
+    ViewData["Title"] = "Timovi";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Timovi</h1>
+
+<p>
+    <a asp-page="Create">Dodaj novi Tim </a>
+</p>
+
+
+<form method="post" class="mb-3">
+    <input type="text" asp-for="SearchText" placeholder="Pretraga po imenu tima" class="form-control w-25 d-inline" />
+    <input type="submit" value="Pretraži" class="btn btn-dark ms-2" />
+</form>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>
+                <a class="btn btn-outline-dark btn-sm" asp-page-handler="SortByName">Naziv tima</a>
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Tim)
+        {
+            <tr>
+                <td>@item.Ime</td>
+                <td>
+                    <a asp-page="./Edit" asp-route-id="@item.Id">Izmeni</a> |
+                    <a asp-page="./DodajZaposlenog" asp-route-timId="@item.Id">Dodaj Zaposlenog</a> |
+                    <a asp-page="./Details" asp-route-id="@item.Id">Detalji</a> |
+                    <a asp-page="./Delete" asp-route-id="@item.Id">Obriši</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

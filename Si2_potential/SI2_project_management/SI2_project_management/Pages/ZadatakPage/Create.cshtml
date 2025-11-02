@@ -1,0 +1,32 @@
+﻿@page "{radniPaketId:int}"
+@model SI2_project_management.Pages.ZadatakPage.CreateModel
+
+@{
+    ViewData["Title"] = "Kreiraj zadatak";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Kreiraj zadatak</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Zadatak.RadniPaketId" />
+
+    <div class="form-group mb-3">
+        <label asp-for="Zadatak.Ime" class="form-label"></label>
+        <input asp-for="Zadatak.Ime" class="form-control" />
+        <span asp-validation-for="Zadatak.Ime" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="Zadatak.VremeZaRad" class="form-label"></label>
+        <input asp-for="Zadatak.VremeZaRad" class="form-control" type="number" min="1" step="1" />
+        <span asp-validation-for="Zadatak.VremeZaRad" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Sačuvaj</button>
+    <a asp-page="./ZadatakPage" asp-route-radniPaketId="@Model.Zadatak.RadniPaketId" class="btn btn-secondary">Nazad</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

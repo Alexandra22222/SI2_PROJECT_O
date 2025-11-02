@@ -1,0 +1,26 @@
+﻿@page "{id:int}"
+@model SI2_project_management.Pages.TimPage.DodeliModel
+
+@{
+    ViewData["Title"] = "Dodeli tim";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Dodeli tim</h2>
+
+<div>
+    <h4>Entitet ID: @Model.EntitetId</h4>
+</div>
+
+<form method="post">
+    <input type="hidden" asp-for="EntitetId" />
+    <div class="form-group">
+        <label for="TimId">Izaberite tim:</label>
+        <select asp-for="TimId" class="form-control" asp-items="Model.TimoviSelectList">
+            <option value="">-- Odaberite tim --</option>
+        </select>
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Dodeli</button>
+    <a asp-page="./Index" class="btn btn-secondary">Nazad</a>
+</form>

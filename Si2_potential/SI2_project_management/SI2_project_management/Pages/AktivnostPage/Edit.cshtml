@@ -1,0 +1,35 @@
+﻿@page "{id:int}"
+@model SI2_project_management.Pages.AktivnostPage.EditModel
+
+@{
+    ViewData["Title"] = "Izmeni aktivnost";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Izmeni aktivnost</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Aktivnost.Id" />
+    <input type="hidden" asp-for="Aktivnost.ZadatakId" />
+
+    <div class="form-group mb-3">
+        <label>Naziv aktivnosti</label>
+        <input asp-for="Aktivnost.Ime" class="form-control" />
+    </div>
+
+    <div class="form-group mb-3">
+        <label>Vreme za rad (u danima)</label>
+        <input asp-for="Aktivnost.VremeZaRad" type="number" min="1" step="1" class="form-control" />
+    </div>
+
+    <div class="form-group mb-3">
+        <label>Status</label>
+        <select asp-for="Aktivnost.StatusZavrsetka" class="form-control">
+            <option value="false">🕓 In progress</option>
+            <option value="true">✅ Complete</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Sačuvaj izmene</button>
+    <a asp-page="./AktivnostPage" asp-route-zadatakId="@Model.Aktivnost.ZadatakId" class="btn btn-secondary">Nazad</a>
+</form>

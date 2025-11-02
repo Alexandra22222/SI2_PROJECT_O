@@ -1,0 +1,22 @@
+﻿@page "{id:int}"
+@model SI2_project_management.Pages.ZadatakPage.DeleteModel
+
+@{
+    ViewData["Title"] = "Brisanje zadatka";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Da li ste sigurni da želite da obrišete ovaj zadatak?</h2>
+
+<div class="border rounded p-3">
+    <h4>@Model.Zadatak.Ime</h4>
+    <p>Datum: @Model.Zadatak.DatumPravljenja.ToString("dd.MM.yyyy")</p>
+    <p>Status: @(Model.Zadatak.StatusZavrsetka ? "Završen" : "U toku")</p>
+</div>
+
+<form method="post">
+    <input type="hidden" asp-for="Zadatak.Id" />
+    <input type="hidden" asp-for="Zadatak.RadniPaketId" />
+    <button type="submit" class="btn btn-danger mt-3">Obriši</button>
+    <a asp-page="./ZadatakPage" asp-route-radniPaketId="@Model.Zadatak.RadniPaketId" class="btn btn-secondary mt-3">Nazad</a>
+</form>

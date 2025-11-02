@@ -1,0 +1,74 @@
+﻿@page "{id:int}"
+@model SI2_project_management.Pages.ZaposleniPage.DetailsModel
+
+@{
+    ViewData["Title"] = "Detalji zaposlenog";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Detalji zaposlenog</h2>
+
+@if (Model.Zaposleni != null)
+{
+    <div class="card mt-3 mb-4">
+        <div class="card-body">
+            <h4>@Model.Zaposleni.Ime @Model.Zaposleni.Prezime</h4>
+            <p><strong>Radni sati:</strong> @Model.Zaposleni.RadniSati</p>
+        </div>
+    </div>
+
+    <p>
+        <a asp-page="ZaposleniMesecno" asp-route-id="@Model.Zaposleni.Id" class="btn btn-outline-primary">📅 Mesečni izveštaj</a>
+    </p>
+
+    <h4>Timovi</h4>
+    @if (Model.TimoviZaposlenog.Count == 0)
+    {
+        <p class="text-muted">Zaposleni trenutno nije član nijednog tima.</p>
+    }
+    else
+    {
+        <ul>
+            @foreach (var tz in Model.TimoviZaposlenog)
+            {
+                <li>@tz.Tim.Ime</li>
+            }
+        </ul>
+    }
+
+    <h4>Zadaci</h4>
+    @if (Model.ZadaciZaZaposlenog.Count == 0)
+    {
+        <p class="text-muted">Zaposleni nema dodeljenih zadataka.</p>
+    }
+    else
+    {
+        <ul>
+            @foreach (var zz in Model.ZadaciZaZaposlenog)
+            {
+                <li>@zz.Zadatak.Ime</li>
+            }
+        </ul>
+    }
+
+    <h4>Aktivnosti</h4>
+    @if (Model.AktivnostiZaZaposlenog.Count == 0)
+    {
+        <p class="text-muted">Zaposleni nema dodeljenih aktivnosti.</p>
+    }
+    else
+    {
+        <ul>
+            @foreach (var az in Model.AktivnostiZaZaposlenog)
+            {
+                <li>@az.Aktivnost.Ime</li>
+            }
+        </ul>
+    }
+
+    <a asp-page="./ZaposleniPage" class="btn btn-secondary mt-3">⬅ Nazad</a>
+}
+else
+{
+    <p class="text-danger">Zaposleni nije pronađen.</p>
+}

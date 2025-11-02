@@ -1,0 +1,41 @@
+﻿@page "{id:int}"
+@model SI2_project_management.Pages.ZadatakPage.EditModel
+
+@{
+    ViewData["Title"] = "Izmena zadatka";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Izmeni zadatak</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Zadatak.Id" />
+    <input type="hidden" asp-for="Zadatak.RadniPaketId" />
+    <input type="hidden" asp-for="Zadatak.DatumPravljenja" />
+
+    <div class="form-group mb-3">
+        <label asp-for="Zadatak.Ime" class="form-label"></label>
+        <input asp-for="Zadatak.Ime" class="form-control" />
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="Zadatak.VremeZaRad" class="form-label"></label>
+        <input asp-for="Zadatak.VremeZaRad" class="form-control" type="number" min="1" step="1" />
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="Zadatak.StatusZavrsetka" class="form-label">Status</label>
+        <select asp-for="Zadatak.StatusZavrsetka" class="form-control">
+            <option value="false">U toku</option>
+            <option value="true">Završen</option>
+        </select>
+    </div>
+
+    <div class="form-group mb-3">
+        <label class="form-label">Datum kreiranja</label>
+        <input value="@Model.Zadatak.DatumPravljenja.ToString("dd.MM.yyyy")" class="form-control" readonly />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Sačuvaj izmene</button>
+    <a asp-page="./ZadatakPage" asp-route-radniPaketId="@Model.Zadatak.RadniPaketId" class="btn btn-secondary">Nazad</a>
+</form>

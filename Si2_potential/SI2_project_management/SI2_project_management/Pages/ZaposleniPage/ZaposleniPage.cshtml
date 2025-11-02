@@ -1,0 +1,48 @@
+﻿@page
+@model SI2_project_management.Pages.ZaposleniPage.ZaposleniModel
+
+@{
+    ViewData["Title"] = "Zaposleni";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4">👩‍💼 Lista zaposlenih</h2>
+
+<p>
+    <a asp-page="./Create" class="btn btn-primary">➕ Kreiraj novog zaposlenog</a>
+</p>
+
+@if (Model.Zaposleni == null || !Model.Zaposleni.Any())
+{
+    <p class="text-muted">Nema registrovanih zaposlenih.</p>
+}
+else
+{
+    <table class="table table-bordered table-striped mt-3">
+        <thead class="table-light">
+            <tr>
+                <th>Ime</th>
+                <th>Prezime</th>
+                <th>Radni sati</th>
+                <th>Tim</th>
+                <th>Akcije</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Zaposleni)
+            {
+                <tr>
+                    <td>@item.Ime</td>
+                    <td>@item.Prezime</td>
+                    <td>@item.RadniSati</td>
+                    <td>@(item.Tim != null ? item.Tim.Ime : "—")</td>
+                    <td>
+                        <a asp-page="./Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">✏️ Izmeni</a>
+                        <a asp-page="./Details" asp-route-id="@item.Id" class="btn btn-sm btn-outline-info">🔍 Detalji</a>
+                        <a asp-page="./Delete" asp-route-id="@item.Id" class="btn btn-sm btn-outline-danger">🗑 Obriši</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

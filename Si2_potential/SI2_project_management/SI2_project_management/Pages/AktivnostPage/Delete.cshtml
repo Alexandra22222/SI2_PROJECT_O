@@ -1,0 +1,35 @@
+﻿@page "{id:int}"
+@model SI2_project_management.Pages.AktivnostPage.DeleteModel
+
+@{
+    ViewData["Title"] = "Obriši aktivnost";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h2>Obriši aktivnost</h2>
+
+<div class="alert alert-warning">
+    <h5>⚠ Da li ste sigurni da želite da obrišete ovu aktivnost?</h5>
+</div>
+
+@if (Model.Aktivnost != null)
+{
+    <div class="card mb-3">
+        <div class="card-body">
+            <h4>@Model.Aktivnost.Ime</h4>
+            <p><strong>Datum kreiranja:</strong> @Model.Aktivnost.DatumPravljenja.ToString("dd.MM.yyyy")</p>
+            <p><strong>Planirani završetak:</strong> @Model.Aktivnost.DatumPravljenja.AddDays((double)Model.Aktivnost.VremeZaRad).ToString("dd.MM.yyyy")</p>
+            <p><strong>Status:</strong> @(Model.Aktivnost.StatusZavrsetka ? "✅ Završena" : "🕓 U toku")</p>
+        </div>
+    </div>
+
+    <form method="post">
+        <input type="hidden" asp-for="Aktivnost.Id" />
+        <button type="submit" class="btn btn-danger">🗑 Obriši</button>
+        <a asp-page="./AktivnostPage" asp-route-zadatakId="@Model.Aktivnost.ZadatakId" class="btn btn-secondary">⬅ Nazad</a>
+    </form>
+}
+else
+{
+    <p class="text-danger">Greška: Aktivnost nije pronađena.</p>
+}

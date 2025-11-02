@@ -1,0 +1,45 @@
+﻿@page
+@model SI2_project_management.Pages.ProjekatPage.ProjekatPageModel
+
+@{
+    ViewData["Title"] = "Projekti";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Projekti</h1>
+
+<p>
+    <a asp-page="Create" class="btn btn-primary">Kreiraj novi projekat</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.Projekat[0].Ime)</th>
+            <th>Datum kreiranja</th>
+            <th>Planirani završetak</th>
+            <th>Status završetka</th>
+            <th>Akcije</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Projekat)
+        {
+            <tr>
+                <td>@item.Ime</td>
+                <td>@item.DatumPravljenja.ToString("dd.MM.yyyy")</td>
+                <td>@item.DatumPravljenja.AddDays((double)item.VremeZaRad).ToString("dd.MM.yyyy")</td>
+                <td>
+                    @(item.StatusZavrsetka ? "Završen" : "U toku")
+                </td>
+                <td>
+                    <a asp-page="./Edit" asp-route-id="@item.Id">Uredi</a> |
+                    <a asp-page="./Details" asp-route-id="@item.Id">Detalji</a> |
+                    <a asp-page="./Delete" asp-route-id="@item.Id">Obriši</a> |
+                    <a asp-page="./Dodeli" asp-route-id="@item.Id">Dodeli</a> |
+                    <a asp-page="/RadniPaketPage/RadniPaketPage" asp-route-projekatId="@item.Id">Radni paketi</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
